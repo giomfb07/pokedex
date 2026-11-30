@@ -520,8 +520,6 @@ npm run build
 | _Giovanna Marques Freire Barbosa_ | [@usuario1](https://github.com/giomfb07) | [linkedin.com/in/usuario1](https://www.linkedin.com/in/giovanna-marques-freire-barbosa/) | giomfbarbosa@gmail.com |
 | _Gabriela Pinheiro Pierazolli_ | [@usuario2](https://github.com/gpierazolli) | [linkedin.com/in/usuario2](https://www.linkedin.com/in/gabrielapierazolli) | gpierazolli2007@gmail.com |
 
-> [!TIP]
-> Substitua os dados acima pelos da dupla.
 
 ---
 
